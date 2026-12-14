@@ -32,6 +32,6 @@ This is a learning project and has not been manufactured or physically tested. T
 
 ## License
 
-Licensed under CERN-OHL-P-2.0.
+This project is licensed under the CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P-2.0).
 
-Feel free to explore the design and suggest improvements..
+Feel free to explore, learn from and modify my design under the terms of the license. This project was created for educational purposes and has not been physically tested or validated for manufacturing.
