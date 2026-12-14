@@ -1,6 +1,7 @@
 <img width="919" height="311" alt="Screenshot 2026-12-14 at 7 29 02 PM" src="https://github.com/user-attachments/assets/3cc2dcd0-5609-48f5-a0a5-921f484601b8" />
 <img width="618" height="607" alt="Screenshot 2026-12-14 at 7 28 32 PM" src="https://github.com/user-attachments/assets/124566c0-5e06-4c71-ae4f-2fc2a5c94d27" />
 <img width="658" height="625" alt="Screenshot 2026-12-14 at 7 28 11 PM" src="https://github.com/user-attachments/assets/ab3881d9-e1e2-4f5e-8566-dab0297b6dd5" />
+
 # Tri-Channel Buck-Boost Converter
 
 This is a 3-channel adjustable buck-boost converter that I designed to learn PCB designing and power electronics. The idea was to have three independently adjustable outputs using a single DC input.
